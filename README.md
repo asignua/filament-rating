@@ -22,7 +22,7 @@ namespaced (`.fi-rating*`) and uses Filament's own colour variables. **Free (MIT
 
 A form with whole stars, half stars and a 10-heart score:
 
-![Rating fields in a form](https://raw.githubusercontent.com/asignua/filament-rating/v1.0.0/art/form.jpg)
+![A review form with rating fields: a half-star overall rating, a clearable quality rating and a score out of 10 shown as hearts](https://raw.githubusercontent.com/asignua/filament-rating/v1.0.0/art/form.jpg)
 
 The same ratings in a table (compact) and in an infolist:
 
